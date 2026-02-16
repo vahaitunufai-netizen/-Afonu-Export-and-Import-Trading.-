@@ -1,0 +1,37 @@
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body { line-height:1.6; background:#f9f9f9; color:#333; }
+
+/* Container */
+.container { width:90%; max-width:1200px; margin:0 auto; }
+
+/* Header */
+header { background:#2a3f54; color:white; padding:15px 0; }
+header .logo { height:50px; vertical-align: middle; }
+header nav { float:right; }
+header nav a { color:white; margin-left:20px; text-decoration:none; font-weight:bold; }
+header::after { content:""; display:block; clear:both; }
+
+/* Sections */
+.section { padding:60px 0; text-align:center; }
+.section h2 { font-size:2rem; margin-bottom:20px; }
+.section p { max-width:700px; margin:10px auto 20px; }
+.section-img { width:100%; max-width:600px; margin-top:20px; border-radius:8px; }
+
+/* Services */
+.services { background:#eef2f7; }
+.service-item { display:inline-block; width:300px; margin:20px; vertical-align:top; }
+.service-item img { width:100%; border-radius:8px; }
+.service-item h3 { margin-top:10px; color:#2a3f54; }
+
+/* Contact Form */
+.contact form { max-width:600px; margin:20px auto 0; text-align:left; }
+.contact input, .contact textarea { width:100%; padding:10px; margin-bottom:10px; border-radius:5px; border:1px solid #ccc; }
+.contact button { background:#2a3f54; color:white; border:none; padding:10px 20px; border-radius:5px; cursor:pointer; font-weight:bold; }
+.contact button:hover { background:#1f2c3a; }
+
+/* Footer */
+footer { background:#2a3f54; color:white; text-align:center; padding:20px 0; margin-top:20px; }
+
+/* Testimonials */
+.testimonials { background:#eef2f7; }
